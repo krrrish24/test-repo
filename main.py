@@ -9,7 +9,8 @@ def make_dict():
         new_dict = {
             'print': "Hello",
             'Want': "NO",
-            "provide": 'Yes'
+            "provide": 'Yes',
+            "Analyze": 'Yes'
         }
         return new_dict
 
