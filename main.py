@@ -8,7 +8,8 @@ def make_dict():
     if rec.get('want') == "Yes":
         new_dict = {
             'print': "Hello",
-            'Want': "NO"
+            'Want': "NO",
+            "provide": 'Yes'
         }
         return new_dict
 
